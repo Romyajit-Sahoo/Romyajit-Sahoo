@@ -7,7 +7,7 @@
 
 <!-- ==================== TYPING ANIMATION ==================== -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=800&lines=Hey+There!+I'm+Romyajit+%F0%9F%91%8B;B.Tech+CSE+Student+%7C+2nd+Year;Backend+Developer+in+the+Making+%F0%9F%9A%80;DSA+Enthusiast+%7C+LeetCode+Problem+Solver+%F0%9F%94%A5;Building+EduTrack+%7C+Open+Source+Lover;System+Design+%7C+AI+Integrations" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=800&lines=Hey+There!+I'm+Romyajit+%F0%9F%91%8B;Backend+Developer+in+the+Making+%F0%9F%9A%80;DSA+Enthusiast+%7C+LeetCode+Problem+Solver+%F0%9F%94%A5;Open+Source+Lover;System+Design+%7C+AI+Integrations" alt="Typing SVG" />
 </a>
 
 <br/><br/>
